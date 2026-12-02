@@ -32,7 +32,8 @@ h2.section { font-size: 20px; margin: 44px 0 14px; }
 .card p:last-child { margin-bottom: 0; }
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-@media (max-width: 640px) { .grid, .grid3 { grid-template-columns: 1fr; } h1 { font-size: 28px; } }
+@media (max-width: 640px) { .grid, .grid3 { grid-template-columns: 1fr; } h1 { font-size: 28px; }
+  header.top { flex-wrap: wrap; } nav { display: flex; flex-wrap: wrap; gap: 6px 16px; } nav a { margin-left: 0; } }
 .step-no { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%;
   background: var(--primary); color: #fff; font-size: 12px; font-weight: 800; margin-bottom: 10px; }
 
